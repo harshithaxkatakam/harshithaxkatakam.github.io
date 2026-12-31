@@ -1,9 +1,10 @@
 {
   "files": {
-    "main.css": "/static/css/main.1d265275.css",
-    "main.js": "/static/js/main.d53196e6.js",
-    "static/css/290.c2108d05.chunk.css": "/static/css/290.c2108d05.chunk.css",
-    "static/js/290.20e0beb3.chunk.js": "/static/js/290.20e0beb3.chunk.js",
+    "main.css": "/static/css/main.3da64129.css",
+    "main.js": "/static/js/main.43cea2c0.js",
+    "static/css/990.bec58b9e.chunk.css": "/static/css/990.bec58b9e.chunk.css",
+    "static/js/990.7defdb1c.chunk.js": "/static/js/990.7defdb1c.chunk.js",
+    "static/media/resume.pdf": "/static/media/resume.8f8bd85da335efa52e6e.pdf",
     "static/media/oracleLogo.jpg": "/static/media/oracleLogo.670b48dcc08249b82a9c.jpg",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/utdLogo.png": "/static/media/utdLogo.3ea537a87b8a134a78f6.png",
@@ -28,10 +29,14 @@
     "static/media/polly.png": "/static/media/polly.46775f5384948ac6eedf.png",
     "static/media/skill.svg": "/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
     "static/media/konyLogo.webp": "/static/media/konyLogo.64ffca9c604f938b8842.webp",
-    "index.html": "/index.html"
+    "index.html": "/index.html",
+    "main.3da64129.css.map": "/static/css/main.3da64129.css.map",
+    "main.43cea2c0.js.map": "/static/js/main.43cea2c0.js.map",
+    "990.bec58b9e.chunk.css.map": "/static/css/990.bec58b9e.chunk.css.map",
+    "990.7defdb1c.chunk.js.map": "/static/js/990.7defdb1c.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.1d265275.css",
-    "static/js/main.d53196e6.js"
+    "static/css/main.3da64129.css",
+    "static/js/main.43cea2c0.js"
   ]
 }
