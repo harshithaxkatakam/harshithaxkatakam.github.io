@@ -161,16 +161,18 @@
 /* 48em = 768px */
 
 @media (min-width: 48em) {
-  .header li {
-    float: left;
-  }
   .header {
     display: flex;
     align-items: center;
     justify-content: space-between;
   }
   .header .menu {
+    display: flex;
+    align-items: center;
     max-height: none;
+  }
+  .header .menu > li {
+    float: none;
   }
   .header .menu-icon {
     display: none;
@@ -186,3 +188,16 @@
 .header .menu.menu-open { max-height: 600px; }
 .header .logo-name { color: #8450b5; }
 .dark-menu.header .logo-name { color: #c29ae8; }
+
+.header .menu > li:last-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 20px;
+}
+
+@media (min-width: 48em) {
+  .header .menu > li:last-child {
+    padding: 0;
+  }
+}
