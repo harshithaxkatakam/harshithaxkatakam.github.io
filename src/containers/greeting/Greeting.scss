@@ -33,8 +33,12 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
-  margin-top: 20px;
+  gap: 16px;
+  margin-top: 12px;
+}
+.button-greeting-div .main-button {
+  margin-right: 0;
+  margin-top: 0;
 }
 .download-link-button {
   text-decoration: none;
@@ -129,3 +133,4 @@
     width: auto;
   }
 }
+

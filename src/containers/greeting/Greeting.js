@@ -11,9 +11,8 @@ import StyleContext from "../../contexts/StyleContext";
 
 export default function Greeting() {
   const { isDark } = useContext(StyleContext);
-  if (!greeting.displayGreeting) {
-    return null;
-  }
+  if (!greeting.displayGreeting) return null;
+
   return (
     <Fade bottom duration={1000} distance="40px">
       <div className="greet-main" id="greeting">
@@ -23,12 +22,11 @@ export default function Greeting() {
               <h1
                 className={isDark ? "dark-mode greeting-text-dark" : "greeting-text"}
               >
-                {" "}
-                {greeting.title}{" "}
-                <span className="wave-emoji">{emoji("👋")}</span>
+                {greeting.title} {emoji("👋")}
               </h1>
               {greeting.subTitle.map((item, i) => (
-                <p key={i}
+                <p
+                  key={i}
                   className={
                     isDark
                       ? "dark-mode greeting-text-p"
@@ -44,10 +42,10 @@ export default function Greeting() {
                 {greeting.resumeLink && (
                   <a
                     href={greeting.resumeLink}
-                    download="Harshitha_Katakam_Resume.docx"
+                    download="Harshitha_Katakam_Resume.pdf"
                     className="main-button download-link-button"
                   >
-                    Download resume (Word)
+                    Download Resume
                   </a>
                 )}
               </div>
@@ -58,9 +56,9 @@ export default function Greeting() {
               <DisplayLottie animationData={landingPerson} />
             ) : (
               <img
-                alt="man sitting on table"
+                alt="Man sitting on table"
                 src={require("../../assets/images/manOnTable.svg")}
-              ></img>
+              />
             )}
           </div>
         </div>

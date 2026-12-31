@@ -1,4 +1,4 @@
-import React, {useContext} from "react";
+import React, {useContext, useState} from "react";
 import Headroom from "react-headroom";
 import "./Header.scss";
 import ToggleSwitch from "../ToggleSwitch/ToggleSwitch";
@@ -15,6 +15,7 @@ import {
 } from "../../portfolio";
 
 function Header() {
+  const [menuOpen, setMenuOpen] = useState(false);
   const {isDark} = useContext(StyleContext);
   const viewExperience = workExperiences.display;
   // const viewOpenSource = openSource.display;
@@ -33,15 +34,10 @@ function Header() {
           <span className="logo-name">{greeting.username}</span>
           <span className="grey-color">/&gt;</span>
         </a>
-        <input className="menu-btn" type="checkbox" id="menu-btn" />
-        <label
-          className="menu-icon"
-          htmlFor="menu-btn"
-          style={{color: "white"}}
-        >
+        <button className="menu-icon" type="button" aria-label="Toggle navigation" aria-expanded={menuOpen} aria-controls="portfolio-menu" onClick={() => setMenuOpen(!menuOpen)}>
           <span className={isDark ? "navicon navicon-dark" : "navicon"}></span>
-        </label>
-        <ul className={isDark ? "dark-menu menu" : "menu"}>
+        </button>
+        <ul id="portfolio-menu" className={(isDark ? "dark-menu menu" : "menu") + (menuOpen ? " menu-open" : "")} onClick={event => { if (event.target.closest("a")) setMenuOpen(false); }}>
           {viewSkills && (
             <li>
               <a href="#skills">Skills</a>
@@ -59,12 +55,12 @@ function Header() {
           )} */}
           {viewBigProjects && (
             <li>
-              <a href="#projects">Projects</a>
+              <a href="#projects">Selected work</a>
             </li>
           )}
           {viewAchievement && (
             <li>
-              <a href="#achievements">Achievements</a>
+              <a href="#achievements">Credentials</a>
             </li>
           )}
           {viewBlog && (
@@ -81,9 +77,9 @@ function Header() {
             <li>
               <a
                 href={resumeSection.url}
-                download="Harshitha_Katakam_Resume.docx"
+                download="Harshitha_Katakam_Resume.pdf"
                 className="download-link-button"
-                aria-label="Download resume (Word)"
+                aria-label="Download resume"
               >Resume</a>
             </li>
           )}
@@ -91,10 +87,7 @@ function Header() {
             <a href="#contact">Contact Me</a>
           </li>
           <li>
-            {/* eslint-disable-next-line jsx-a11y/anchor-is-valid */}
-            <a href="#">
-              <ToggleSwitch />
-            </a>
+            <ToggleSwitch />
           </li>
         </ul>
       </header>

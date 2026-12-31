@@ -1,97 +1,42 @@
 @import "../../_globalColor";
-
-.card-image {
-  width: 100%;
-  object-fit: contain;
-  aspect-ratio: 1 / 1;
-}
-
-.card-title {
-  color: $titleColor;
-  font-size: 22px;
-  line-height: 24px;
+.selected-work { scroll-margin-top: 90px; }
+.selected-work h2 { margin-top: 0; margin-bottom: 16px; }
+.case-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.case-card { padding: 26px; border: 1px solid $lightBorder1; border-radius: 12px; background: $lightBackground2; color: $textColor; }
+.case-card.dark-mode { background: $darkBackground; color: $textColorDark; border-color: #51515d; }
+.case-card h3 { font-size: 24px; line-height: 1.25; margin: 12px 0 20px; }
+.case-card p { line-height: 1.6; font-size: 16px; }
+.case-company { font-size: 13px !important; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+.case-result { border-left: 3px solid #a56bdc; padding-left: 12px; font-weight: 700; }
+.case-stack { font-size: 14px !important; }
+.case-detail { margin-top: 24px; padding-top: 16px; border-top: 1px solid #777; }
+.case-detail summary, .work-archive summary, .credential-archive summary { cursor: pointer; padding: 8px 0; font-weight: 700; }
+.case-detail h4 { margin: 24px 0 6px; font-size: 16px; }
+.case-detail h4 + p { margin-top: 0; }
+.work-archive { margin-top: 28px; }
+.archive-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.archive-list li { border-bottom: 1px solid #777; padding-bottom: 20px; }
+.archive-list h3 { font-size: 17px; line-height: 1.4; }
+.archive-list a { color: inherit; text-underline-offset: 4px; display: inline-block; margin: 6px 18px 6px 0; }
+.archive-list a.view-project-button {
+  border: 1px solid #a56bdc;
+  border-radius: 6px;
+  color: #7a3db0;
+  font-size: 14px;
   font-weight: 700;
-  margin: 15px 0 0 0;
+  margin: 8px 12px 6px 0;
+  padding: 5px 9px;
+  text-decoration: none;
+  transition: all 0.2s ease;
 }
-
-.card-subtitle {
-  color: $cardSubtitle;
-  font-size: 17px;
-  line-height: 1.5rem;
+.archive-list a.view-project-button:hover {
+  background: #a56bdc;
+  color: #fff;
+  transform: translateY(-2px);
 }
-
-.project-card {
-  display: flex;
-  flex-direction: column;
-  background-color: $lightBackground2;
-  padding: 1.5rem;
-  border-radius: 10px;
-  border: 1px solid $lightBorder1;
-  justify-content: center;
+.archive-list a.view-project-button.dark-mode {
+  border-color: #d7b7f2;
+  color: #d7b7f2;
 }
-
-.project-card-light {
-  box-shadow: $lightBoxShadowDark 0px 10px 30px -15px;
-  -webkit-transition: all 0.3s ease;
-  -o-transition: all 0.3s ease;
-  transition: all 0.3s ease;
-}
-
-.project-card-dark {
-  box-shadow: 0px 10px 30px -15px $darkBoxShadow;
-  -webkit-transition: all 0.3s ease;
-  -o-transition: all 0.3s ease;
-  transition: all 0.25s ease;
-}
-
-.project-detail {
-  text-align: center;
-}
-
-.project-card-light:hover {
-  box-shadow: $lightBoxShadowDark 0px 20px 30px -10px;
-}
-
-.project-card-dark:hover {
-  box-shadow: 0px 20px 30px -10px $darkBoxShadow;
-}
-
-.project-image {
-  position: relative;
-  height: 250px;
-  overflow: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-.projects-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 1rem 1rem;
-}
-
-.project-card-footer span.project-tag {
-  background: $buttonColor;
-  color: $lightBackground3;
-  vertical-align: middle;
-  align-items: center;
-  border-radius: 4px;
-  display: inline-flex;
-  font-size: 0.75rem;
-  height: 2em;
-  justify-content: center;
-  white-space: nowrap;
-  line-height: 1.5;
-  margin: 0 0.5rem 0.5rem 0;
-  padding: 0 0.75em;
-  cursor: pointer;
-  transition: 0.2s ease-in;
-}
-
-@media (max-width: 768px) {
-  .project-subtitle {
-    font-size: 16px;
-    text-align: center;
-  }
-}
+@media (max-width: 1050px) { .case-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .archive-list { grid-template-columns: 1fr; } .case-card { padding: 22px; } }

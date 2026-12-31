@@ -4,6 +4,7 @@
 
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
+import resumePdf from "./containers/greeting/resume.pdf";
 
 // Splash Screen
 
@@ -28,7 +29,7 @@ const greeting = {
   ],
 
   resumeLink:
-    "/Harshitha_Katakam_Resume.docx", // Set to empty to hide the button
+    resumePdf, // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -46,16 +47,14 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "Engineering skills",
-  subTitle: "Full-stack development, cloud services and applied AI",
+  subTitle: "The technologies behind my production and integration work",
   skills: [
-    emoji("⚡ Build full-stack products with Java, Python, TypeScript, JavaScript, and SQL, prioritizing scalable architecture and clean delivery."),
-    emoji("⚡ Design Python data pipelines, ETL workflows, and backend services using FastAPI, Django, Flask, and PyTest for reliable data processing."),
-    emoji("⚡ Create AI/ML and computer-vision solutions with OpenCV, PyTorch, LLM integrations, and AI-assisted development workflows."),
-    emoji("⚡ Deliver modern web experiences with React.js, Next.js, TypeScript, REST APIs, GraphQL, and responsive micro-frontend applications."),
-    emoji("⚡ Build polished frontend interfaces with reusable components, state management, and performance-focused rendering for complex product workflows."),
-    emoji("⚡ Build backend systems with Python REST APIs, Node.js, Spring Boot, microservices, and background processing for high-volume workloads."),
-    emoji("⚡ Work across PostgreSQL, MySQL, MongoDB, DynamoDB, AWS, Docker, Kubernetes, and CI/CD pipelines with strong testing and collaboration practices.")
-  ],
+    "Frontend — React, TypeScript, Next.js and micro frontends. Built merchandising tools, interactive dashboards and accessible clinical imaging controls.",
+    "Backend — Node.js, Express, Java and Spring Boot. Designed REST and GraphQL APIs, authentication and database access for web applications.",
+    "Cloud and delivery — AWS Lambda, API Gateway, Docker, Kubernetes and CI/CD. Reduced backend response times by 45% at CDx Diagnostics.",
+    "Quality — Jest, React Testing Library, Postman and Bruno. Maintained 90%+ coverage at Walmart and 95%+ UI coverage at CDx.",
+    "Payments and modernization — ACH, wire and instant payments, OAuth 2.0, mTLS and webhooks. Used agentic workflows to model legacy applications at FIS."
+],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
@@ -318,6 +317,42 @@ const openSource = {
 };
 
 // Some big projects you have worked on
+
+const featuredWork = [
+  {
+    "id": "payments",
+    "company": "FIS",
+    "title": "Connecting payment risk evaluation across services",
+    "stack": "React · Node.js · AWS Lambda · Kong · Sardine",
+    "result": "Secure, responsive fraud monitoring integrated across business and commercial banking systems",
+    "problem": "Business and commercial banking platforms needed a defined fraud monitoring flow for ACH, wire and instant payments.",
+    "contribution": "Co-designed the integration across React, Node.js, TypeScript and AWS Lambda. Served as the primary Sardine liaison and provided acting technical lead coverage across US and India teams.",
+    "engineering": "Reviewed API contracts, payment payloads and webhook-driven status updates. Resolved OAuth 2.0 and mTLS access issues and used Bruno to trace sandbox responses to matched rules.",
+    "outcome": "Verified four amount-based risk levels and documented repeatable tests. Clarified open questions around failure handling and final payment disposition during integration planning."
+  },
+  {
+    "id": "retail",
+    "company": "Sam’s Club (Walmart)",
+    "title": "From purchase recommendations to planning tools",
+    "stack": "React · TypeScript · Node.js · Redux · Chart.js",
+    "result": "Club Alignment Tool shipped from prototype to production",
+    "problem": "Merchants needed to compare purchase quantities and seasonal demand before committing to a buying plan.",
+    "contribution": "Owned frontend development and API integration for Digital Buy Plan. Partnered with data scientists on recommendation APIs and took the Club Alignment Tool from its initial architecture through the first release.",
+    "engineering": "Connected optimization APIs to the Buy Quantity Tool. Used React Context and localStorage to retain scenario inputs and Chart.js to compare forecasts and recommended quantities.",
+    "outcome": "Delivered tools supporting inventory decisions for millions of products. Maintained 90%+ coverage across 1,000+ tests and supported production releases."
+  },
+  {
+    "id": "clinical",
+    "company": "CDx Diagnostics",
+    "title": "A faster clinical imaging workflow",
+    "stack": "React · Next.js · Node.js · GraphQL · OpenSeadragon",
+    "result": "40% reduction in interface load time",
+    "problem": "Pathologists needed responsive access to large imaging datasets and controls for examining diagnostic images.",
+    "contribution": "Worked with clinicians to rebuild the interface in React, Next.js and TypeScript. Developed clinical data APIs and keyboard-accessible filtering and image controls.",
+    "engineering": "Combined lazy loading and server-side rendering with GraphQL and React Query caching. Used OpenSeadragon and CSS filters for brightness, gamma and contrast adjustments.",
+    "outcome": "Reduced load time by 40%. Led automated UI testing to 95%+ coverage and reduced frontend bug reports by 50%."
+  }
+];
 
 const bigProjects = {
   title: "Projects",
@@ -795,6 +830,7 @@ export {
   workExperiences,
   openSource,
   bigProjects,
+  featuredWork,
   achievementSection,
   blogSection,
   talkSection,

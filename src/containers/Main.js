@@ -52,12 +52,11 @@ const Main = () => {
           <>
             <Header />
             <Greeting />
+            <WorkExperience />
+            <StartupProject />
             <Skills />
             <StackProgress />
-            <WorkExperience />
             <Education />
-            {/* <Projects /> */}
-            <StartupProject />
             <Achievement />
             {/* <Blogs /> */}
             {/* <Talks /> */}
