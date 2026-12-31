@@ -1,9 +1,9 @@
 {
   "files": {
-    "main.css": "/static/css/main.f83e7877.css",
-    "main.js": "/static/js/main.be8d5125.js",
-    "static/css/990.bec58b9e.chunk.css": "/static/css/990.bec58b9e.chunk.css",
-    "static/js/990.72cb19fb.chunk.js": "/static/js/990.72cb19fb.chunk.js",
+    "main.css": "/static/css/main.1d265275.css",
+    "main.js": "/static/js/main.d53196e6.js",
+    "static/css/290.c2108d05.chunk.css": "/static/css/290.c2108d05.chunk.css",
+    "static/js/290.20e0beb3.chunk.js": "/static/js/290.20e0beb3.chunk.js",
     "static/media/oracleLogo.jpg": "/static/media/oracleLogo.670b48dcc08249b82a9c.jpg",
     "static/media/Montserrat-Regular.ttf": "/static/media/Montserrat-Regular.3cd786652b8a2e9d41f2.ttf",
     "static/media/utdLogo.png": "/static/media/utdLogo.3ea537a87b8a134a78f6.png",
@@ -12,6 +12,7 @@
     "static/media/Agustina.woff": "/static/media/Agustina.eb0c59dda4cc308cba96.woff",
     "static/media/jntuLogo.png": "/static/media/jntuLogo.1ca5764866a6686119c6.png",
     "static/media/expedia.jpg": "/static/media/expedia.bf9cd8611fd0362aa58b.jpg",
+    "static/media/fis-mark.png": "/static/media/fis-mark.f6a0601efa46bda70811.png",
     "static/media/manOnTable.svg": "/static/media/manOnTable.8f117eb207e57ed8f89d67d595aceb45.svg",
     "static/media/ibmLogo.png": "/static/media/ibmLogo.dbf187e2aeedbb42f75a.png",
     "static/media/esp.jpg": "/static/media/esp.da93b0e19a9d76bcb702.jpg",
@@ -27,14 +28,10 @@
     "static/media/polly.png": "/static/media/polly.46775f5384948ac6eedf.png",
     "static/media/skill.svg": "/static/media/skill.35a147662ab0a1d15e579690446e0258.svg",
     "static/media/konyLogo.webp": "/static/media/konyLogo.64ffca9c604f938b8842.webp",
-    "index.html": "/index.html",
-    "main.f83e7877.css.map": "/static/css/main.f83e7877.css.map",
-    "main.be8d5125.js.map": "/static/js/main.be8d5125.js.map",
-    "990.bec58b9e.chunk.css.map": "/static/css/990.bec58b9e.chunk.css.map",
-    "990.72cb19fb.chunk.js.map": "/static/js/990.72cb19fb.chunk.js.map"
+    "index.html": "/index.html"
   },
   "entrypoints": [
-    "static/css/main.f83e7877.css",
-    "static/js/main.be8d5125.js"
+    "static/css/main.1d265275.css",
+    "static/js/main.d53196e6.js"
   ]
 }
