@@ -8,7 +8,7 @@ import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your
 // Splash Screen
 
 const splashScreen = {
-  enabled: true, // set false to disable splash screen
+  enabled: false, // set false to disable splash screen
   animation: splashAnimation,
   duration: 2000 // Set animation duration as per your animation
 };
@@ -21,17 +21,14 @@ const illustration = {
 
 const greeting = {
   username: "Harshitha Katakam",
-  title: "Hi all, I'm Harshitha",
+  title: "Harshitha Katakam",
   subTitle: [
-    emoji("✨ Full Stack Software Engineer"),
-    emoji("✨ Expert in building scalable, high-performance apps"),
-    emoji("✨ Creating seamless digital experiences"),
-    emoji("✨ Solving complex engineering challenges"),
-    emoji("✨ Contributing to impactful tech solutions."),
-    emoji("✨ Building future, one line of code at a time!")
+    "Senior Full Stack Engineer",
+    "I build software for banking, retail and healthcare, from React and TypeScript interfaces to APIs powered by Node.js, Java and Spring Boot on AWS."
   ],
+
   resumeLink:
-    "https://drive.google.com/file/d/1MKejgUJ1UM1GbScdFy_9QfATH8ie5DdN/view?usp=sharing", // Set to empty to hide the button
+    "/Harshitha_Katakam_Resume.docx", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -48,15 +45,16 @@ const socialMediaLinks = {
 // Skills Section
 
 const skillsSection = {
-  title: "What I do",
-  subTitle: "Building scalable, secure, and cloud-native applications with modern full-stack technologies.",
+  title: "Engineering skills",
+  subTitle: "Full-stack development, cloud services and applied AI",
   skills: [
-    emoji("⚡ Develop full-stack applications using Java, Spring Boot, ReactJS, and Node.js with a strong focus on performance and maintainability."),
-    emoji("⚡ Design and deploy scalable microservices and RESTful APIs across cloud platforms like AWS and Azure."),
-    emoji("⚡ Automate CI/CD pipelines using GitHub Actions, Jenkins, Docker, and Kubernetes for streamlined, production-ready deployments."),
-    emoji("⚡ Implement enterprise-grade authentication, RBAC, and secure data communication using OAuth 2.0, JWT, and Azure AD."),
-    emoji("⚡ Lead frontend architecture and design, delivering highly interactive and accessible UIs with React, Next.js, Redux, and TypeScript."),
-    emoji("⚡ Monitor, optimize, and troubleshoot distributed systems using tools like Azure Monitor, Prometheus, and Grafana.")
+    emoji("⚡ Build full-stack products with Java, Python, TypeScript, JavaScript, and SQL, prioritizing scalable architecture and clean delivery."),
+    emoji("⚡ Design Python data pipelines, ETL workflows, and backend services using FastAPI, Django, Flask, and PyTest for reliable data processing."),
+    emoji("⚡ Create AI/ML and computer-vision solutions with OpenCV, PyTorch, LLM integrations, and AI-assisted development workflows."),
+    emoji("⚡ Deliver modern web experiences with React.js, Next.js, TypeScript, REST APIs, GraphQL, and responsive micro-frontend applications."),
+    emoji("⚡ Build polished frontend interfaces with reusable components, state management, and performance-focused rendering for complex product workflows."),
+    emoji("⚡ Build backend systems with Python REST APIs, Node.js, Spring Boot, microservices, and background processing for high-volume workloads."),
+    emoji("⚡ Work across PostgreSQL, MySQL, MongoDB, DynamoDB, AWS, Docker, Kubernetes, and CI/CD pipelines with strong testing and collaboration practices.")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -163,9 +161,9 @@ const educationInfo = {
     {
       schoolName: "The University of Texas at Dallas - Texas, USA",
       logo: require("./assets/images/utdLogo.png"),
-      subHeader: "Master of Business Administration",
+      subHeader: "Master of Business Administration, Digital Product Management",
       duration: "August 2022 - December 2024",
-      desc: "Participated in the research of XXX and published 3 papers.",
+      desc: "",
       descBullets: [
         "CGPA: 3.74",
         "Dean's Excellence Scholar"
@@ -174,9 +172,9 @@ const educationInfo = {
     {
       schoolName: "The University of Texas at Dallas - Texas, USA",
       logo: require("./assets/images/utdLogo.png"),
-      subHeader: "Master of Science in Management Information Systems",
+      subHeader: "Master of Science, Information Technology and Management",
       duration: "August 2022 - December 2024",
-      desc: "Participated in the research of XXX and published 3 papers.",
+      desc: "",
       descBullets: [
         "CGPA: 3.94",
         "Dean's Excellence Scholar",
@@ -197,13 +195,16 @@ const educationInfo = {
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
-  viewSkillBars: true, // Set it to true to show Proficiency Section
+  viewSkillBars: false,
   coreExpertise: [
-    emoji("⚡ Frontend Development: Crafting dynamic and responsive UIs using React.js, Next.js, TypeScript, and TailwindCSS."),
-    emoji("⚡ Backend Development: Architecting and optimizing RESTful APIs, GraphQL, and microservices using Node.js, Python, and Java (Spring Boot)."),
-    emoji("☁️ Cloud & DevOps: Deploying robust solutions on AWS, GCP, and Azure, leveraging Docker, Kubernetes, Terraform, and CI/CD pipelines (Jenkins, GitHub Actions, AWS CodePipeline)."),
-    emoji("🤖 AI & Automation: Implementing AI-powered systems, data processing pipelines, and workflow automation for increased efficiency."),
-    emoji("🔒 Security & Performance: Ensuring high availability, scalability, and security with best practices like OAuth 2.0, JWT, and role-based access control (RBAC).")
+    emoji("⚡ Languages & Core Stack: Python, TypeScript, JavaScript (ES6+), Java, and SQL for modern full-stack engineering."),
+    emoji("🧠 Python & Data: Building Python data pipelines, ETL flows, Django/Flask/FastAPI services, and PyTest-driven backend systems."),
+    emoji("🤖 AI / ML / CV: Delivering computer-use agents, computer vision, OpenCV, PyTorch, LLM integrations, model evaluation, and AI-assisted development."),
+    emoji("🌐 Web Development: Creating React.js, Next.js, TypeScript, REST/GraphQL apps with responsive, single-page, and micro-frontend experiences."),
+    emoji("⚙️ Backend & APIs: Designing Python REST APIs, Node.js services, Spring Boot microservices, and asynchronous/background processing."),
+    emoji("🗄️ Databases & Cloud: Working with PostgreSQL, MySQL, MongoDB, DynamoDB, AWS, Docker, Kubernetes, CI/CD, Jenkins, and GitHub Actions."),
+    emoji("✅ Testing & Quality: Building robust test suites with PyTest, Jest, JUnit, React Testing Library, and 95%+ coverage standards."),
+    emoji("🤝 Environments: Thriving in research-lab, Agile/Scrum, Unix/Linux, and cross-functional collaboration settings with researchers and data scientists.")
   ],
   whatILoveDoing: [
     emoji("🧠  Solving complex engineering challenges with innovative and scalable solutions."),
@@ -232,53 +233,65 @@ const workExperiences = {
   display: true,
   experience: [
     {
+      role: "Sr. Software Engineer",
+      company: "FIS",
+      companylogo: require("./assets/images/fis-mark.png"),
+      date: "September 2026 – Present",
+      desc: "",
+      descBullets: [
+        "Led technical coordination for Sardine fraud monitoring across two banking platforms covering ACH, wire and instant payments.",
+        "Co-designed the risk scoring workflow across React, Node.js and AWS Lambda, including Kong API routing and webhook updates after review.",
+        "Resolved OAuth 2.0 and mTLS issues and used Bruno to trace all four sandbox risk levels to the rules that triggered them.",
+        "Served as acting technical lead across US and India teams and as the primary contact for Sardine.",
+        "Partnered with Orion AI Factory to model legacy business logic and technology dependencies for modernization."
+      ]
+    },
+    {
+      role: "Software Engineer III (Full Stack)",
+      company: "Sam’s Club (Walmart)",
+      companylogo: require("./assets/images/samsclubLogo.png"),
+      date: "May 2025 – August 2026",
+      desc: "",
+      descBullets: [
+        "Owned the Digital Buy Plan React micro frontend and API integration. Built Node.js and Express services with request validation, pagination and error handling.",
+        "Co-designed APIs with data scientists for the Buy Quantity Tool, supporting purchasing decisions across millions of products.",
+        "Shipped the Club Alignment Tool from prototype to production with Redux state management.",
+        "Maintained 90%+ coverage across 1,000+ tests with Jest and React Testing Library."
+      ]
+    },
+    {
       role: "Senior Full Stack Engineer",
-      company: "CDX Diagnostics",
+      company: "CDx Diagnostics",
       companylogo: require("./assets/images/cdx.jpeg"),
-      date: "May 2023 – Present",
+      date: "September 2024 – May 2025",
       desc: "",
       descBullets: [
-        "Led technical architecture of an AI-powered diagnostic platform using React, Next.js, TypeScript, and TailwindCSS, boosting load speed by 40%",
-        "Integrated Java-based microservices via REST APIs and GraphQL, reducing API response time and enhancing backend scalability",
-        "Implemented domain-driven design with Spring Boot and Spring Security, strengthening application security and maintainability",
-        "Built CI/CD pipelines using Jenkins and GitHub Actions; deployed Dockerized Spring Boot apps to Azure Kubernetes Service (AKS)",
-        "Configured Azure Monitor and Application Insights for performance observability and issue resolution",
-        "Enhanced data caching using React Query and Axios, reducing over-fetching and API load",
-        "Achieved 95%+ frontend test coverage with Jest and React Testing Library, reducing regression defects",
-        "Improved patient diagnostic accuracy with image manipulation tools using OpenSeadragon and CSS filters",
-        "Collaborated cross-functionally to align frontend/backend implementations with enterprise health compliance (HIPAA, HL7, FHIR)"
+        "Rebuilt the imaging interface with React, Next.js and TypeScript, cutting load time by 40%.",
+        "Built Node.js and Express APIs with MongoDB and JWT authentication. Reduced redundant requests with GraphQL and React Query.",
+        "Delivered WCAG-compliant image controls and led UI testing with 95%+ coverage, cutting frontend bug reports by 50%."
       ]
     },
     {
       role: "Full Stack Engineer",
-      company: "The University of Texas at Dallas - AIMDB SOC",
+      company: "UT Dallas · AIMDB SOC",
       companylogo: require("./assets/images/utdLogo.png"),
-      date: "September 2022 – August 2024",
+      date: "August 2023 – August 2024",
       desc: "",
       descBullets: [
-        "Engineered scalable full-stack analytics web application using React.js, Node.js, & Express.js, serving 500+ monthly users and powering research data analysis across multiple university departments",
-        "Implemented lazy loading, virtual scrolling, and memoization, reducing initial page load time for large datasets by 42% (from ~3.8s to ~2.2s)",
-        "Designed intuitive filtering interfaces, dashboards, and state-driven visualizations by integrating libraries like D3.js and Chart.js to support real-time research analysis and storytelling across large datasets – increasing user engagement",
-        "Built a high throughput distributed backend system with Node.js, Python, and PostgreSQL, processing over 1M records/day and seamlessly supporting multiple ingestion pipelines from third-party data sources – monitored using Prometheus + Grafana",
-        "Integrated API data caching & optimized client-server communication using Axios, reducing API response time & minimizing redundant calls",
-        "Provided technical mentorship to 200+ students across 30+ full-stack capstone projects; project on-time delivery improved from 70% to 92% through structured code reviews, GitHub PR templates, and collaborative debugging sessions"
+        "Delivered AI research applications with Java, React and Node.js. Built REST and GraphQL APIs and optimized PostgreSQL and MongoDB queries.",
+        "Built interactive D3.js and ECharts dashboards and mentored 200+ students in software engineering."
       ]
     },
     {
       role: "Full Stack Engineer",
-      company: "CDX Diagnostics",
+      company: "CDx Diagnostics",
       companylogo: require("./assets/images/cdx.jpeg"),
       date: "August 2021 – August 2022",
       desc: "",
       descBullets: [
-        "Built a secure work organization platform using React, TypeScript, Java (Spring Boot), Node.js, and Express, supporting 200+ users",
-        "Developed 20+ backend features with JWT-based secure APIs and integrated MongoDB for data persistence",
-        "Designed CI/CD workflows with GitHub Actions and Docker, automating tests and deployments to Azure AKS",
-        "Implemented RBAC using Azure AD and AWS Cognito, reducing unauthorized access incidents",
-        "Optimized AWS infrastructure with Lambda, API Gateway, and DynamoDB, improving scalability and backend response time",
-        "Improved database performance using PostgreSQL and DynamoDB, enabling faster query and data access",
-        "Achieved 90%+ test coverage using Jest and led TDD initiatives to minimize post-release bugs",
-        "Participated in architecture design and code reviews, enhancing system stability and scalability"
+        "Led five engineers delivering a React and Node.js platform for 200+ monthly active users.",
+        "Secured REST APIs with JWT and integrated Postman tests into CI, cutting regression detection time by 25%.",
+        "Cut backend response times by 45% using AWS Lambda and API Gateway and reduced monthly AWS costs by 20%."
       ]
     },
     {
@@ -288,13 +301,8 @@ const workExperiences = {
       date: "May 2019 – August 2021",
       desc: "",
       descBullets: [
-        "Developed enterprise-grade banking applications using React, JavaScript, and Spring Boot for 100,000+ global users",
-        "Built and secured RESTful APIs using Spring Boot, OAuth 2.0, and JWT authentication for high-value transactional data",
-        "Improved UI/UX accessibility through WCAG 2.1 compliance and full internationalization (i18n)",
-        "Reduced API latency by refactoring MySQL schemas and optimizing backend logic",
-        "Automated CI/CD pipelines using Jenkins, reducing deployment time by over 40%",
-        "Resolved frontend bugs via proactive debugging and implemented responsive design across multiple platforms",
-        "Implemented modular frontend architecture with React Hooks and Redux, improving codebase reusability"
+        "Built React components for banking applications serving 100,000+ customers.",
+        "Developed multithreaded Java and Spring Boot microservices and integrated REST and WebSocket APIs for live financial dashboards."
       ]
     }
   ]
@@ -305,7 +313,7 @@ const workExperiences = {
 To know how to get github key look at readme.md */
 
 const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
+  showGithubProfile: "false", // Set true or false to show Contact profile using Github, defaults to true
   display: true // Set false to hide this section, defaults to true
 };
 
@@ -507,7 +515,7 @@ const bigProjects = {
 const achievementSection = {
   title: emoji("Achievements And Certifications 🏆 "),
   subtitle:
-    "Achievements, Certifications, Award Letters, and Some Cool Stuff that I have done!",
+    "IBM Full Stack Developer Professional · AWS Solutions Architect Associate · Kony Frontend Developer Expert",
 
   achievementsCards: [
     {
@@ -755,14 +763,14 @@ const podcastSection = {
 const resumeSection = {
   title: "Resume",
   subtitle: "Feel free to download my resume",
-  url: "https://drive.google.com/file/d/1MKejgUJ1UM1GbScdFy_9QfATH8ie5DdN/view?usp=sharing",
+  url: greeting.resumeLink,
   display: true // Set false to hide this section, defaults to true
 };
 
 const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
-    "Discuss a project or just want to say Hi? My Inbox is open for all.",
+    "Based in Harrison, NJ. Contact me about full-stack engineering, payments and product development.",
   number: "(+1) 682-373-3508",
   email_address: "harshithaxkatakam@gmail.com"
 };

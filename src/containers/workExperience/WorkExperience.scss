@@ -30,6 +30,12 @@
 }
 
 @media (max-width: 768px) {
+  .experience-cards-div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .experience-container > * {
+    min-width: 0;
+  }
   .experience-heading {
     font-size: 30px;
     text-align: center;

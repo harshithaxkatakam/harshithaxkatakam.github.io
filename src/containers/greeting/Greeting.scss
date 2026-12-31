@@ -31,6 +31,9 @@
 }
 .button-greeting-div {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
   margin-top: 20px;
 }
 .download-link-button {
@@ -50,8 +53,8 @@
 }
 
 .greeting-text-p {
-  font-size: 25px;
-  line-height: 25px;
+  font-size: 21px;
+  line-height: 1.5;
 }
 
 .greeting-image-div > img {

@@ -49,7 +49,7 @@ function Header() {
           )}
           {viewExperience && (
             <li>
-              <a href="#experience">Work Experiences</a>
+              <a href="#experience">Experience</a>
             </li>
           )}
           {/* {viewOpenSource && (
@@ -80,10 +80,10 @@ function Header() {
           {viewResume && (
             <li>
               <a
-                href="https://drive.google.com/file/d/1MKejgUJ1UM1GbScdFy_9QfATH8ie5DdN/view?usp=sharing"
-                download="Resume.pdf"
+                href={resumeSection.url}
+                download="Harshitha_Katakam_Resume.docx"
                 className="download-link-button"
-                target="blank"
+                aria-label="Download resume (Word)"
               >Resume</a>
             </li>
           )}

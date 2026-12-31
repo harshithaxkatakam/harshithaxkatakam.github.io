@@ -154,3 +154,11 @@
     font-size: 16px;
   }
 }
+
+.experience-roundedimg[alt="FIS"] {
+  background-color: #fff;
+  object-position: center;
+}
+.experience-banner:has(.experience-roundedimg[alt="FIS"]) {
+  background: #134332 !important;
+}

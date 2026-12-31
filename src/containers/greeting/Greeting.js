@@ -28,7 +28,7 @@ export default function Greeting() {
                 <span className="wave-emoji">{emoji("👋")}</span>
               </h1>
               {greeting.subTitle.map((item, i) => (
-                <p
+                <p key={i}
                   className={
                     isDark
                       ? "dark-mode greeting-text-p"
@@ -44,10 +44,10 @@ export default function Greeting() {
                 {greeting.resumeLink && (
                   <a
                     href={greeting.resumeLink}
-                    download="Resume.pdf"
-                    className="download-link-button"
+                    download="Harshitha_Katakam_Resume.docx"
+                    className="main-button download-link-button"
                   >
-                    <Button text="Download my resume" href={greeting.resumeLink} newTab={true}/>
+                    Download resume (Word)
                   </a>
                 )}
               </div>
